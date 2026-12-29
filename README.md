@@ -12,11 +12,11 @@ An [Obsidian](https://obsidian.md) plugin that helps you track missed prayers an
 
 **ما فات** إضافة تساعدك على تنظيم ومتابعة قضاء الصلوات الفائتة. تتيح لك تحديد عدد السنوات التي تريد حساب الصلوات عنها، وتسجيل الصلوات التي تقضيها، ومتابعة ما تبقى من خطتك.
 
-![لوحة ما فات](images/dashboard.png)
+![لوحة ما فات](./images/dashboard.png)
 
-![التقويم](images/calendar.png)
+![التقويم](./images/calendar.png)
 
-![الاحصائيات](images/sat.png)
+![الاحصائيات](./images/sat.png)
 
 ### المميزات
 
