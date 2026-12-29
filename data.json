@@ -1,9 +1,9 @@
 {
-  "totalYears": 34,
-  "dailyTarget": 600,
-  "totalPrayers": 62050,
-  "remainingPrayers": 62050,
-  "prayersToday": 5,
+  "totalYears": 0,
+  "dailyTarget": 0,
+  "totalPrayers": 0,
+  "remainingPrayers": 0,
+  "prayersToday": 0,
   "completedDays": 0,
   "dailyLog": []
 }
