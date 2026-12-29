@@ -1,0 +1,454 @@
+/*
+@settings
+name: ما فات
+id: ma-fat
+settings:
+  -
+    id: ma-fat-background
+    title: لون خلفية اللوحة
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#f3f8f7'
+    default-dark: '#172b30'
+  -
+    id: ma-fat-card
+    title: لون البطاقات
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#ffffff'
+    default-dark: '#1c343c'
+  -
+    id: ma-fat-accent
+    title: اللون المميز
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#187b70'
+    default-dark: '#9ce6d5'
+  -
+    id: ma-fat-text
+    title: لون النص
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#203438'
+    default-dark: '#f1f7f5'
+  -
+    id: ma-fat-muted
+    title: لون النص الثانوي
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#597174'
+    default-dark: '#b6d0d1'
+  -
+    id: ma-fat-border
+    title: لون الحدود
+    type: variable-themed-color
+    format: hex
+    opacity: false
+    default-light: '#d6e4e1'
+    default-dark: '#304b52'
+*/
+
+.ma-fat-dashboard {
+  --ma-fat-bg: var(--ma-fat-background, #172b30);
+  --ma-fat-card-bg: var(--ma-fat-card, #1c343c);
+  --ma-fat-accent-color: var(--ma-fat-accent, #9ce6d5);
+  --ma-fat-text-color: var(--ma-fat-text, #f1f7f5);
+  --ma-fat-muted-color: var(--ma-fat-muted, #b6d0d1);
+  --ma-fat-border-color: var(--ma-fat-border, #304b52);
+
+  direction: rtl;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 8px;
+  color: var(--ma-fat-text-color);
+  background: var(--ma-fat-bg);
+  overflow-wrap: anywhere;
+}
+
+.ma-fat-dashboard * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.ma-fat-dashboard .ma-fat-title {
+  margin: 0 0 20px;
+  font-size: clamp(1.35rem, 4vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ma-fat-dashboard .ma-fat-card {
+  padding: 16px;
+  color: var(--ma-fat-text-color);
+  background: var(--ma-fat-card-bg);
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 14px;
+}
+
+.ma-fat-dashboard .ma-fat-year {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.ma-fat-dashboard .ma-fat-total {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.ma-fat-dashboard .ma-fat-label {
+  margin-bottom: 8px;
+  color: var(--ma-fat-muted-color);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.ma-fat-dashboard .ma-fat-number {
+  color: var(--ma-fat-accent-color);
+  font-size: clamp(1.5rem, 5vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ma-fat-dashboard .ma-fat-counters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ma-fat-dashboard .ma-fat-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.ma-fat-dashboard .ma-fat-buttons button {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: normal;
+}
+
+.ma-fat-dashboard .ma-fat-buttons button:first-child {
+  color: #10252b;
+  background: var(--ma-fat-accent-color);
+  border: 1px solid transparent;
+}
+
+.ma-fat-dashboard .ma-fat-buttons button:first-child:hover {
+  filter: brightness(1.08);
+}
+
+.ma-fat-dashboard .ma-fat-estimates {
+  margin-top: 16px;
+}
+
+.ma-fat-dashboard .ma-fat-estimates h3 {
+  margin-top: 0;
+  color: var(--ma-fat-accent-color);
+  line-height: 1.5;
+}
+
+.ma-fat-dashboard .ma-fat-estimates p {
+  color: var(--ma-fat-muted-color);
+  line-height: 1.7;
+}
+
+.ma-fat-dashboard .ma-fat-estimate-row {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--ma-fat-border-color);
+  line-height: 1.7;
+}
+
+.ma-fat-dashboard .ma-fat-estimate-row:last-child {
+  border-bottom: none;
+}
+
+.ma-fat-dashboard .ma-fat-estimate-row strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ma-fat-text-color);
+}
+
+.ma-fat-dashboard .ma-fat-estimate-row div {
+  color: var(--ma-fat-muted-color);
+  font-size: 0.9rem;
+}
+
+/* الشاشات الصغيرة */
+@media (max-width: 480px) {
+  .ma-fat-dashboard {
+    padding: 4px;
+  }
+
+  .ma-fat-dashboard .ma-fat-card {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  
+ .ma-fat-dashboard .ma-fat-counters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+  .ma-fat-dashboard .ma-fat-buttons {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .ma-fat-dashboard .ma-fat-buttons button {
+    min-height: 48px;
+    font-size: 1rem;
+  }
+
+  .ma-fat-dashboard .ma-fat-estimate-row {
+    padding: 10px 0;
+  }
+}
+
+/* التبويبات */
+.ma-fat-dashboard .ma-fat-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--ma-fat-border-color);
+}
+
+.ma-fat-dashboard .ma-fat-tab {
+  min-height: 42px;
+  padding: 8px 6px;
+  color: var(--ma-fat-muted-color);
+  background: transparent;
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: normal;
+}
+
+.ma-fat-dashboard .ma-fat-tab.is-active {
+  color: var(--ma-fat-accent-color);
+  background: var(--ma-fat-card-bg);
+  border-color: var(--ma-fat-accent-color);
+}
+
+.ma-fat-dashboard .ma-fat-tab-content,
+.ma-fat-dashboard .ma-fat-page {
+  width: 100%;
+  min-width: 0;
+}
+
+/* رأس التقويم */
+.ma-fat-dashboard .ma-fat-calendar-header {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-header h3 {
+  margin: 0;
+  color: var(--ma-fat-accent-color);
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-header button {
+  min-height: 40px;
+  color: var(--ma-fat-text-color);
+  background: var(--ma-fat-card-bg);
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+/* شبكة التقويم */
+.ma-fat-dashboard .ma-fat-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  width: 100%;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-weekday {
+  padding: 8px 0;
+  color: var(--ma-fat-muted-color);
+  text-align: center;
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-empty {
+  min-height: 54px;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+  min-height: 54px;
+  padding: 4px 1px;
+  color: var(--ma-fat-text-color);
+  background: var(--ma-fat-card-bg);
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 9px;
+  font-size: 0.9rem;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-day.has-prayers {
+  border-color: var(--ma-fat-accent-color);
+  background: color-mix(
+    in srgb,
+    var(--ma-fat-accent-color) 18%,
+    var(--ma-fat-card-bg)
+  );
+  font-weight: 600;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-day.has-prayers:hover {
+  background: color-mix(
+    in srgb,
+    var(--ma-fat-accent-color) 28%,
+    var(--ma-fat-card-bg)
+  );
+}
+
+.ma-fat-dashboard .ma-fat-calendar-day.is-selected {
+  outline: 2px solid var(--ma-fat-accent-color);
+  outline-offset: -2px;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-day small {
+  color: var(--ma-fat-accent-color);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* تفاصيل اليوم المختار */
+.ma-fat-dashboard .ma-fat-calendar-details {
+  margin-top: 16px;
+  padding: 14px;
+  background: var(--ma-fat-card-bg);
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 12px;
+}
+
+.ma-fat-dashboard .ma-fat-calendar-details h4 {
+  margin: 0 0 8px;
+  color: var(--ma-fat-accent-color);
+}
+
+.ma-fat-dashboard .ma-fat-calendar-details p {
+  margin: 0;
+  color: var(--ma-fat-muted-color);
+  line-height: 1.7;
+}
+
+/* الإحصائيات */
+.ma-fat-dashboard .ma-fat-stat-card {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .ma-fat-dashboard .ma-fat-tabs {
+    gap: 5px;
+  }
+
+  .ma-fat-dashboard .ma-fat-tab {
+    padding: 8px 3px;
+    font-size: 0.8rem;
+  }
+
+  .ma-fat-dashboard .ma-fat-calendar {
+    gap: 3px;
+  }
+
+  .ma-fat-dashboard .ma-fat-calendar-weekday {
+    font-size: 0.65rem;
+  }
+
+  .ma-fat-dashboard .ma-fat-calendar-day,
+  .ma-fat-dashboard .ma-fat-calendar-empty {
+    min-height: 44px;
+  }
+}
+/* شريط التقدم */
+.ma-fat-dashboard .ma-fat-progress-card {
+  margin-top: 12px;
+  text-align: right;
+}
+
+.ma-fat-dashboard .ma-fat-progress-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.ma-fat-dashboard .ma-fat-progress-percentage {
+  color: var(--ma-fat-accent-color);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.ma-fat-dashboard .ma-fat-progress-count {
+  color: var(--ma-fat-muted-color);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.ma-fat-dashboard .ma-fat-progress-track {
+  width: 100%;
+  height: 14px;
+  overflow: hidden;
+  background: var(--ma-fat-bg);
+  border: 1px solid var(--ma-fat-border-color);
+  border-radius: 999px;
+  direction: ltr;
+}
+
+.ma-fat-dashboard .ma-fat-progress-fill {
+  height: 100%;
+  background: var(--ma-fat-accent-color);
+  border-radius: 999px;
+  transition: width 250ms ease;
+}
+
+.ma-fat-undo-button {
+  font-size: 12px;
+  padding: 4px 9px;
+  min-width: 32px;
+  opacity: 0.75;
+  color: var(--text-muted);
+  background-color: var(--background-modifier-hover);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+}
+
+.ma-fat-undo-button:hover {
+  opacity: 1;
+  color: var(--text-normal);
+  background-color: var(--background-modifier-active-hover);
+}
+

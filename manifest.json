@@ -1,0 +1,10 @@
+
+{
+  "id": "ma-fat",
+  "name": "ما فات",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "إضافة لمتابعة قضاء الصلوات الفائتة.",
+  "author": "",
+  "isDesktopOnly": false
+}
